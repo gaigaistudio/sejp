@@ -50,6 +50,8 @@
 
 ![無検閲大規模モデル](venice.jpg)
 
-**【免責事項】本記事はあくまでAI動画生成における技術的アプローチを検証・解説するものであり、アダルト動画の生成を推奨するものではありません。ご利用の際は、お住まいの地域の法律や規制を必ず遵守してください。**
+**[今すぐWSdAIプラットフォームに登録して、無検閲AI動画の制作を始めましょう](https://wavespeed.ai/?ref=sejp)**
 
-[[18+] Complete Guide to Uncensored AI Video Generation: Top NSFW Tools & Step-by-Step Tutorial](https://github.com/gaigaistudio/18video)
+【免責事項】本記事はあくまでAI動画生成における技術的アプローチを検証・解説するものであり、アダルト動画の生成を推奨するものではありません。ご利用の際は、お住まいの地域の法律や規制を必ず遵守してください。
+
+
